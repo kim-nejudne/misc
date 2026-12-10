@@ -9,7 +9,7 @@ from pathlib import Path
 
 HERE = Path(__file__).parent
 PAGE = HERE / "nintendo-exclusives-itinerary.html"
-GEN_ORDER = ["Gen 3", "Gen 4", "Gen 5", "Gen 6", "Gen 7", "Gen 8", "Switch", "Switch 2"]
+GEN_ORDER = ["Gen 5", "Gen 6", "Gen 7", "Gen 8", "Switch", "Switch 2"]
 MARK = re.compile(r"/\*GAMES_JSON\*/.*?/\*END_GAMES_JSON\*/", re.S)
 
 
