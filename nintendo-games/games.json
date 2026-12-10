@@ -1,0 +1,2728 @@
+[
+  {
+    "order": 1,
+    "title": "Super Mario Bros.",
+    "platform": "NES",
+    "generation": "Gen 3",
+    "release_date": "1985-10-01",
+    "release_date_precision": "month",
+    "release_region": "NA",
+    "series": "Super Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "NES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+      "https://www.nintendolife.com/games/switch-eshop/arcade_archives_vs_super_mario_bros",
+      "https://mario.nintendo.com/history/",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 2,
+    "title": "Kid Icarus",
+    "platform": "NES",
+    "generation": "Gen 3",
+    "release_date": "1987-07-01",
+    "release_date_precision": "month",
+    "release_region": "NA",
+    "series": "Kid Icarus",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "NES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kid_Icarus",
+      "https://thegamesdb.net/game.php?id=130",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 3,
+    "title": "Metroid",
+    "platform": "NES",
+    "generation": "Gen 3",
+    "release_date": "1987-08-15",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Metroid",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "NES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Metroid_(video_game)",
+      "https://www.nintendolife.com/games/nes/metroid",
+      "https://thegamesdb.net/game.php?id=123",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 4,
+    "title": "The Legend of Zelda",
+    "platform": "NES",
+    "generation": "Gen 3",
+    "release_date": "1987-08-22",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "NES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(video_game)",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 5,
+    "title": "Super Mario Bros. 2",
+    "platform": "NES",
+    "generation": "Gen 3",
+    "release_date": "1988-10-09",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Super Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "NES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Mario_Bros._2",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 6,
+    "title": "Zelda II: The Adventure of Link",
+    "platform": "NES",
+    "generation": "Gen 3",
+    "release_date": "1988-12-01",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "NES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zelda_II:_The_Adventure_of_Link",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 7,
+    "title": "Super Mario Bros. 3",
+    "platform": "NES",
+    "generation": "Gen 3",
+    "release_date": "1990-02-12",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Super Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "NES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Mario_Bros._3",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 8,
+    "title": "StarTropics",
+    "platform": "NES",
+    "generation": "Gen 3",
+    "release_date": "1990-12-26",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "StarTropics",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "NES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/StarTropics",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 9,
+    "title": "Kirby's Adventure",
+    "platform": "NES",
+    "generation": "Gen 3",
+    "release_date": "1993-05-01",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Kirby",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "NES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kirby's_Adventure",
+      "https://www.nintendolife.com/games/nes/kirbys_adventure",
+      "https://www.giantbomb.com/games/3030-15890/",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 10,
+    "title": "EarthBound Beginnings",
+    "platform": "NES",
+    "generation": "Gen 3",
+    "release_date": "2015-06-14",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Mother",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "NES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mother_(video_game)",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 11,
+    "title": "Fire Emblem: Shadow Dragon and the Blade of Light",
+    "platform": "NES",
+    "generation": "Gen 3",
+    "release_date": "2020-12-04",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Fire Emblem",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fire_Emblem:_Shadow_Dragon_and_the_Blade_of_Light",
+      "https://delistedgames.com/?p=14157"
+    ]
+  },
+  {
+    "order": 12,
+    "title": "Super Mario Land",
+    "platform": "Game Boy",
+    "generation": "Gen 4",
+    "release_date": "1989-07-31",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Super Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "Game Boy · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Mario_Land",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 13,
+    "title": "Super Mario Land 2: 6 Golden Coins",
+    "platform": "Game Boy",
+    "generation": "Gen 4",
+    "release_date": "1992-11-02",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Super Mario",
+    "continues_from": "Super Mario Land",
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "Game Boy · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Mario_Land_2:_6_Golden_Coins",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 14,
+    "title": "Super Mario World",
+    "platform": "SNES",
+    "generation": "Gen 4",
+    "release_date": "1991-08-23",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Super Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "SNES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Mario_World",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 15,
+    "title": "Metroid II: Return of Samus",
+    "platform": "Game Boy",
+    "generation": "Gen 4",
+    "release_date": "1991-11-01",
+    "release_date_precision": "month",
+    "release_region": "NA",
+    "series": "Metroid",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "Game Boy · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Metroid_II:_Return_of_Samus",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 16,
+    "title": "Super Metroid",
+    "platform": "SNES",
+    "generation": "Gen 4",
+    "release_date": "1994-04-18",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Metroid",
+    "continues_from": "Metroid II: Return of Samus",
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "SNES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Metroid",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 17,
+    "title": "The Legend of Zelda: A Link to the Past",
+    "platform": "SNES",
+    "generation": "Gen 4",
+    "release_date": "1992-04-13",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "SNES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 18,
+    "title": "Kirby's Dream Land",
+    "platform": "Game Boy",
+    "generation": "Gen 4",
+    "release_date": "1992-08-01",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Kirby",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "Game Boy · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kirby's_Dream_Land",
+      "https://thegamesdb.net/game.php?id=8706",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 19,
+    "title": "The Legend of Zelda: Link's Awakening",
+    "platform": "Game Boy",
+    "generation": "Gen 4",
+    "release_date": "1993-08-06",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Link's_Awakening"
+    ]
+  },
+  {
+    "order": 20,
+    "title": "Illusion of Gaia",
+    "platform": "SNES",
+    "generation": "Gen 4",
+    "release_date": "1994-09-26",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Illusion of Gaia",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Illusion_of_Gaia"
+    ]
+  },
+  {
+    "order": 21,
+    "title": "Donkey Kong Country",
+    "platform": "SNES",
+    "generation": "Gen 4",
+    "release_date": "1994-11-21",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Donkey Kong",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "SNES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 22,
+    "title": "EarthBound",
+    "platform": "SNES",
+    "generation": "Gen 4",
+    "release_date": "1995-06-05",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Mother",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "SNES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/EarthBound",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 23,
+    "title": "Super Mario World 2: Yoshi's Island",
+    "platform": "SNES",
+    "generation": "Gen 4",
+    "release_date": "1995-10-04",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Yoshi",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "SNES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Mario_World_2:_Yoshi's_Island",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 24,
+    "title": "Secret of Evermore",
+    "platform": "SNES",
+    "generation": "Gen 4",
+    "release_date": "1995-10-17",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Secret of Evermore",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Secret_of_Evermore"
+    ]
+  },
+  {
+    "order": 25,
+    "title": "Donkey Kong Country 2: Diddy's Kong Quest",
+    "platform": "SNES",
+    "generation": "Gen 4",
+    "release_date": "1995-12-04",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Donkey Kong",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "SNES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donkey_Kong_Country_2:_Diddy's_Kong_Quest",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 26,
+    "title": "Super Mario RPG: Legend of the Seven Stars",
+    "platform": "SNES",
+    "generation": "Gen 4",
+    "release_date": "1996-05-13",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Mario RPG",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Mario_RPG"
+    ]
+  },
+  {
+    "order": 27,
+    "title": "Kirby Super Star",
+    "platform": "SNES",
+    "generation": "Gen 4",
+    "release_date": "1996-09-20",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Kirby",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "SNES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kirby_Super_Star",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 28,
+    "title": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+    "platform": "SNES",
+    "generation": "Gen 4",
+    "release_date": "1996-11-18",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Donkey Kong",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "SNES · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donkey_Kong_Country_3:_Dixie_Kong's_Double_Trouble!",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 29,
+    "title": "Pokémon Red and Blue",
+    "platform": "Game Boy",
+    "generation": "Gen 4",
+    "release_date": "1998-09-28",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Pokémon",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pokémon_Red,_Blue,_and_Yellow"
+    ]
+  },
+  {
+    "order": 30,
+    "title": "Super Mario 64",
+    "platform": "Nintendo 64",
+    "generation": "Gen 5",
+    "release_date": "1996-09-29",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Super Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "N64 · Expansion Pack",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Mario_64",
+      "https://en.wikipedia.org/wiki/Super_Mario_3D_All-Stars",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 31,
+    "title": "Star Fox 64",
+    "platform": "Nintendo 64",
+    "generation": "Gen 5",
+    "release_date": "1997-06-30",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Star Fox",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "N64 · Expansion Pack",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Star_Fox_64",
+      "https://www.nintendolife.com/news/2026/05/star-fox-is-finally-getting-another-game-out-june-2026-exclusively-on-switch-2",
+      "https://gameinformer.com/nintendo-direct/2026/05/06/star-fox-remakes-star-fox-64-on-switch-2-this-june",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 32,
+    "title": "The Legend of Zelda: Ocarina of Time",
+    "platform": "Nintendo 64",
+    "generation": "Gen 5",
+    "release_date": "1998-11-23",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "N64 · Expansion Pack",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Ocarina_of_Time",
+      "https://gameinformer.com/nintendo-direct/2026/06/09/the-nintendo-switch-2-remake-of-the-legend-of-zelda-ocarina-of-time",
+      "https://engadget.com/2252620/switch-2-remake-of-legend-of-zelda-ocarina-of-time-arrives-november-5",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 33,
+    "title": "The Legend of Zelda: Majora's Mask",
+    "platform": "Nintendo 64",
+    "generation": "Gen 5",
+    "release_date": "2000-10-26",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": "The Legend of Zelda: Ocarina of Time",
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "N64 · Expansion Pack",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Majora%27s_Mask",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 34,
+    "title": "Donkey Kong 64",
+    "platform": "Nintendo 64",
+    "generation": "Gen 5",
+    "release_date": "1999-11-22",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Donkey Kong",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "N64 · Expansion Pack",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donkey_Kong_64",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 35,
+    "title": "Kirby 64: The Crystal Shards",
+    "platform": "Nintendo 64",
+    "generation": "Gen 5",
+    "release_date": "2000-06-26",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Kirby",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "N64 · Expansion Pack",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kirby_64:_The_Crystal_Shards",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 36,
+    "title": "Ogre Battle 64: Person of Lordly Caliber",
+    "platform": "Nintendo 64",
+    "generation": "Gen 5",
+    "release_date": "2000-10-05",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Ogre Battle",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ogre_Battle_64"
+    ]
+  },
+  {
+    "order": 37,
+    "title": "Pokémon Gold and Silver",
+    "platform": "Game Boy Color",
+    "generation": "Gen 5",
+    "release_date": "2000-10-15",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Pokémon",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Gold_and_Silver",
+      "https://mynintendonews.com/2026/02/20/pokemon-firered-leafgreen-coming-to-nintendo-switch-eshop-on-27th-february/"
+    ]
+  },
+  {
+    "order": 38,
+    "title": "Paper Mario",
+    "platform": "Nintendo 64",
+    "generation": "Gen 5",
+    "release_date": "2001-02-05",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Paper Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "N64 · Expansion Pack",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paper_Mario_(video_game)",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 39,
+    "title": "The Legend of Zelda: Oracle of Seasons",
+    "platform": "Game Boy Color",
+    "generation": "Gen 5",
+    "release_date": "2001-05-14",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "Game Boy Color · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Oracle_of_Seasons_and_Oracle_of_Ages",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 40,
+    "title": "The Legend of Zelda: Oracle of Ages",
+    "platform": "Game Boy Color",
+    "generation": "Gen 5",
+    "release_date": "2001-05-14",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "Game Boy Color · Base",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Oracle_of_Seasons_and_Oracle_of_Ages",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 41,
+    "title": "Advance Wars",
+    "platform": "Game Boy Advance",
+    "generation": "Gen 6",
+    "release_date": "2001-09-10",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Advance Wars",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Advance_Wars",
+      "https://en.wikipedia.org/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp"
+    ]
+  },
+  {
+    "order": 42,
+    "title": "Golden Sun",
+    "platform": "Game Boy Advance",
+    "generation": "Gen 6",
+    "release_date": "2001-11-12",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Golden Sun",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "GBA · Expansion Pack",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Golden_Sun_(video_game)",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 43,
+    "title": "Golden Sun: The Lost Age",
+    "platform": "Game Boy Advance",
+    "generation": "Gen 6",
+    "release_date": "2003-04-14",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Golden Sun",
+    "continues_from": "Golden Sun",
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "GBA · Expansion Pack",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Golden_Sun:_The_Lost_Age",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 44,
+    "title": "Luigi's Mansion",
+    "platform": "GameCube",
+    "generation": "Gen 6",
+    "release_date": "2001-11-18",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Luigi's Mansion",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "GameCube · Expansion Pack",
+        "switch2_only": true
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luigi%27s_Mansion",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 45,
+    "title": "Pikmin",
+    "platform": "GameCube",
+    "generation": "Gen 6",
+    "release_date": "2001-12-03",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Pikmin",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": "Pikmin 1 + 2",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pikmin_(video_game)",
+      "https://en.wikipedia.org/wiki/Pikmin_1_%2B_2"
+    ]
+  },
+  {
+    "order": 46,
+    "title": "Pikmin 2",
+    "platform": "GameCube",
+    "generation": "Gen 6",
+    "release_date": "2004-08-30",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Pikmin",
+    "continues_from": "Pikmin",
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": "Pikmin 1 + 2",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pikmin_2",
+      "https://en.wikipedia.org/wiki/Pikmin_1_%2B_2"
+    ]
+  },
+  {
+    "order": 47,
+    "title": "Eternal Darkness: Sanity's Requiem",
+    "platform": "GameCube",
+    "generation": "Gen 6",
+    "release_date": "2002-06-24",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Eternal Darkness",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Eternal_Darkness"
+    ]
+  },
+  {
+    "order": 48,
+    "title": "Super Mario Sunshine",
+    "platform": "GameCube",
+    "generation": "Gen 6",
+    "release_date": "2002-08-26",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Super Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "GameCube · Expansion Pack",
+        "switch2_only": true
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Mario_Sunshine",
+      "https://en.wikipedia.org/wiki/Super_Mario_3D_All-Stars",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 49,
+    "title": "Metroid Prime",
+    "platform": "GameCube",
+    "generation": "Gen 6",
+    "release_date": "2002-11-18",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Metroid",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Metroid_Prime",
+      "https://en.wikipedia.org/wiki/Metroid_Prime_Remastered",
+      "https://shinesparkers.net/metroid-prime-for-wii-slated-to-come-to-nvidia-shield-in-china/"
+    ]
+  },
+  {
+    "order": 50,
+    "title": "Metroid Fusion",
+    "platform": "Game Boy Advance",
+    "generation": "Gen 6",
+    "release_date": "2002-11-18",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Metroid",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "GBA · Expansion Pack",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Metroid_Fusion",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 51,
+    "title": "Pokémon Ruby and Sapphire",
+    "platform": "Game Boy Advance",
+    "generation": "Gen 6",
+    "release_date": "2003-03-19",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Pokémon",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Ruby_and_Sapphire",
+      "https://godisageek.com/2026/10/pokemon-ruby-sapphire-switch-leak/"
+    ]
+  },
+  {
+    "order": 52,
+    "title": "The Legend of Zelda: The Wind Waker",
+    "platform": "GameCube",
+    "generation": "Gen 6",
+    "release_date": "2003-03-24",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "GameCube · Expansion Pack",
+        "switch2_only": true
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_The_Wind_Waker",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 53,
+    "title": "Final Fantasy Tactics Advance",
+    "platform": "Game Boy Advance",
+    "generation": "Gen 6",
+    "release_date": "2003-09-08",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Final Fantasy Tactics",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Final_Fantasy_Tactics_Advance"
+    ]
+  },
+  {
+    "order": 54,
+    "title": "Fire Emblem: The Blazing Blade",
+    "platform": "Game Boy Advance",
+    "generation": "Gen 6",
+    "release_date": "2003-11-03",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Fire Emblem",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "GBA · Expansion Pack",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fire_Emblem:_The_Blazing_Blade",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 55,
+    "title": "Mario & Luigi: Superstar Saga",
+    "platform": "Game Boy Advance",
+    "generation": "Gen 6",
+    "release_date": "2003-11-17",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Mario & Luigi",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "GBA · Expansion Pack",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_%26_Luigi:_Superstar_Saga",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 56,
+    "title": "Paper Mario: The Thousand-Year Door",
+    "platform": "GameCube",
+    "generation": "Gen 6",
+    "release_date": "2004-10-11",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Paper Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paper_Mario:_The_Thousand-Year_Door"
+    ]
+  },
+  {
+    "order": 57,
+    "title": "Kirby & the Amazing Mirror",
+    "platform": "Game Boy Advance",
+    "generation": "Gen 6",
+    "release_date": "2004-10-18",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Kirby",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "GBA · Expansion Pack",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kirby_%26_the_Amazing_Mirror",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 58,
+    "title": "Metroid Prime 2: Echoes",
+    "platform": "GameCube",
+    "generation": "Gen 6",
+    "release_date": "2004-11-15",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Metroid",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Metroid_Prime_2:_Echoes",
+      "https://shinesparkers.net/metroid-prime-2-might-be-coming-to-nintendo-switch-online/"
+    ]
+  },
+  {
+    "order": 59,
+    "title": "The Legend of Zelda: The Minish Cap",
+    "platform": "Game Boy Advance",
+    "generation": "Gen 6",
+    "release_date": "2005-01-10",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "GBA · Expansion Pack",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_The_Minish_Cap",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 60,
+    "title": "Fire Emblem: The Sacred Stones",
+    "platform": "Game Boy Advance",
+    "generation": "Gen 6",
+    "release_date": "2005-05-23",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Fire Emblem",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "GBA · Expansion Pack",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fire_Emblem:_The_Sacred_Stones",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 61,
+    "title": "Fire Emblem: Path of Radiance",
+    "platform": "GameCube",
+    "generation": "Gen 6",
+    "release_date": "2005-10-17",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Fire Emblem",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "nso",
+        "detail": "GameCube · Expansion Pack",
+        "switch2_only": true
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fire_Emblem:_Path_of_Radiance",
+      "https://en.wikipedia.org/wiki/Nintendo_Classics",
+      "https://www.nintendo.com/us/online/nintendo-switch-online/classic-games/"
+    ]
+  },
+  {
+    "order": 62,
+    "title": "Mario & Luigi: Partners in Time",
+    "platform": "Nintendo DS",
+    "generation": "Gen 7",
+    "release_date": "2005-11-28",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Mario & Luigi",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_%26_Luigi:_Partners_in_Time"
+    ]
+  },
+  {
+    "order": 63,
+    "title": "New Super Mario Bros.",
+    "platform": "Nintendo DS",
+    "generation": "Gen 7",
+    "release_date": "2006-05-15",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Super Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_Super_Mario_Bros."
+    ]
+  },
+  {
+    "order": 64,
+    "title": "Hotel Dusk: Room 215",
+    "platform": "Nintendo DS",
+    "generation": "Gen 7",
+    "release_date": "2007-01-22",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Hotel Dusk",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hotel_Dusk:_Room_215",
+      "https://opencritic.com/news/16860/nintendo-could-be-re-releasing-this-cult-classic-detective-game-after-trademark-filing"
+    ]
+  },
+  {
+    "order": 65,
+    "title": "Super Paper Mario",
+    "platform": "Wii",
+    "generation": "Gen 7",
+    "release_date": "2007-04-09",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Paper Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Paper_Mario"
+    ]
+  },
+  {
+    "order": 66,
+    "title": "Pokémon Diamond and Pearl",
+    "platform": "Nintendo DS",
+    "generation": "Gen 7",
+    "release_date": "2007-04-22",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Pokémon",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Diamond_and_Pearl"
+    ]
+  },
+  {
+    "order": 67,
+    "title": "Metroid Prime 3: Corruption",
+    "platform": "Wii",
+    "generation": "Gen 7",
+    "release_date": "2007-08-27",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Metroid",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Metroid_Prime_3:_Corruption",
+      "https://gameinformer.com/nintendo-direct/2026/09/09/everything-announced-at-the-september-2026-nintendo-direct"
+    ]
+  },
+  {
+    "order": 68,
+    "title": "The Legend of Zelda: Phantom Hourglass",
+    "platform": "Nintendo DS",
+    "generation": "Gen 7",
+    "release_date": "2007-10-01",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": "The Legend of Zelda: The Wind Waker",
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Phantom_Hourglass"
+    ]
+  },
+  {
+    "order": 69,
+    "title": "Fire Emblem: Radiant Dawn",
+    "platform": "Wii",
+    "generation": "Gen 7",
+    "release_date": "2007-11-05",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Fire Emblem",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fire_Emblem:_Radiant_Dawn"
+    ]
+  },
+  {
+    "order": 70,
+    "title": "Final Fantasy Tactics A2: Grimoire of the Rift",
+    "platform": "Nintendo DS",
+    "generation": "Gen 7",
+    "release_date": "2008-06-24",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Final Fantasy Tactics",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Final_Fantasy_Tactics_A2:_Grimoire_of_the_Rift"
+    ]
+  },
+  {
+    "order": 71,
+    "title": "Mario & Luigi: Bowser's Inside Story",
+    "platform": "Nintendo DS",
+    "generation": "Gen 7",
+    "release_date": "2009-09-14",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Mario & Luigi",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_%26_Luigi:_Bowser%27s_Inside_Story",
+      "https://nintendolife.com/games/ds/mario_and_luigi_bowsers_inside_story"
+    ]
+  },
+  {
+    "order": 72,
+    "title": "The Legend of Zelda: Spirit Tracks",
+    "platform": "Nintendo DS",
+    "generation": "Gen 7",
+    "release_date": "2009-12-07",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Spirit_Tracks"
+    ]
+  },
+  {
+    "order": 73,
+    "title": "Super Mario Galaxy 2",
+    "platform": "Wii",
+    "generation": "Gen 7",
+    "release_date": "2010-05-23",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Super Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": "Super Mario Galaxy + Super Mario Galaxy 2",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Mario_Galaxy_2",
+      "https://www.nintendolife.com/news/2025/09/super-mario-galaxy-1-and-2-bundle-confirmed-for-switch-launching-october"
+    ]
+  },
+  {
+    "order": 74,
+    "title": "Dragon Quest IX: Sentinels of the Starry Skies",
+    "platform": "Nintendo DS",
+    "generation": "Gen 7",
+    "release_date": "2010-07-11",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Dragon Quest",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dragon_Quest_IX"
+    ]
+  },
+  {
+    "order": 75,
+    "title": "Metroid: Other M",
+    "platform": "Wii",
+    "generation": "Gen 7",
+    "release_date": "2010-08-31",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Metroid",
+    "continues_from": "Super Metroid",
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Metroid:_Other_M"
+    ]
+  },
+  {
+    "order": 76,
+    "title": "Last Window: The Secret of Cape West",
+    "platform": "Nintendo DS",
+    "generation": "Gen 7",
+    "release_date": "2010-09-17",
+    "release_date_precision": "day",
+    "release_region": "PAL",
+    "series": "Hotel Dusk",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Last_Window:_The_Secret_of_Cape_West"
+    ]
+  },
+  {
+    "order": 77,
+    "title": "Radiant Historia",
+    "platform": "Nintendo DS",
+    "generation": "Gen 7",
+    "release_date": "2011-02-22",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Radiant Historia",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Radiant_Historia"
+    ]
+  },
+  {
+    "order": 78,
+    "title": "Pokémon Black and White",
+    "platform": "Nintendo DS",
+    "generation": "Gen 7",
+    "release_date": "2011-03-06",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Pokémon",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Black_and_White"
+    ]
+  },
+  {
+    "order": 79,
+    "title": "Kirby's Return to Dream Land",
+    "platform": "Wii",
+    "generation": "Gen 7",
+    "release_date": "2011-10-24",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Kirby",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kirby%27s_Return_to_Dream_Land"
+    ]
+  },
+  {
+    "order": 80,
+    "title": "The Legend of Zelda: Skyward Sword",
+    "platform": "Wii",
+    "generation": "Gen 7",
+    "release_date": "2011-11-20",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Skyward_Sword"
+    ]
+  },
+  {
+    "order": 81,
+    "title": "Xenoblade Chronicles",
+    "platform": "Wii",
+    "generation": "Gen 7",
+    "release_date": "2012-04-06",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Xenoblade",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_(video_game)",
+      "https://www.thesixthaxis.com/2026/06/09/all-the-ports-announcements-and-release-dates-from-the-nintendo-direct-june-2026/"
+    ]
+  },
+  {
+    "order": 82,
+    "title": "The Last Story",
+    "platform": "Wii",
+    "generation": "Gen 7",
+    "release_date": "2012-08-14",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "The Last Story",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Last_Story"
+    ]
+  },
+  {
+    "order": 83,
+    "title": "Super Mario 3D Land",
+    "platform": "Nintendo 3DS",
+    "generation": "Gen 8",
+    "release_date": "2011-11-13",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Super Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Mario_3D_Land"
+    ]
+  },
+  {
+    "order": 84,
+    "title": "Kid Icarus: Uprising",
+    "platform": "Nintendo 3DS",
+    "generation": "Gen 8",
+    "release_date": "2012-03-23",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Kid Icarus",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kid_Icarus:_Uprising",
+      "https://www.gamesradar.com/masahiro-sakurai-says-kid-icarus-uprising-probably-isnt-getting-a-switch-port-or-a-sequel-and-thats-a-damn-shame/"
+    ]
+  },
+  {
+    "order": 85,
+    "title": "Fire Emblem Awakening",
+    "platform": "Nintendo 3DS",
+    "generation": "Gen 8",
+    "release_date": "2013-02-04",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Fire Emblem",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fire_Emblem_Awakening",
+      "https://en.wikipedia.org/wiki/List_of_Fire_Emblem_video_games"
+    ]
+  },
+  {
+    "order": 86,
+    "title": "Luigi's Mansion: Dark Moon",
+    "platform": "Nintendo 3DS",
+    "generation": "Gen 8",
+    "release_date": "2013-03-24",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Luigi's Mansion",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luigi%27s_Mansion:_Dark_Moon"
+    ]
+  },
+  {
+    "order": 87,
+    "title": "Shin Megami Tensei IV",
+    "platform": "Nintendo 3DS",
+    "generation": "Gen 8",
+    "release_date": "2013-07-16",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Shin Megami Tensei",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shin_Megami_Tensei_IV"
+    ]
+  },
+  {
+    "order": 88,
+    "title": "Pikmin 3",
+    "platform": "Wii U",
+    "generation": "Gen 8",
+    "release_date": "2013-08-04",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Pikmin",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pikmin_3"
+    ]
+  },
+  {
+    "order": 89,
+    "title": "Pokémon X and Y",
+    "platform": "Nintendo 3DS",
+    "generation": "Gen 8",
+    "release_date": "2013-10-12",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Pokémon",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pok%C3%A9mon_X_and_Y"
+    ]
+  },
+  {
+    "order": 90,
+    "title": "The Legend of Zelda: A Link Between Worlds",
+    "platform": "Nintendo 3DS",
+    "generation": "Gen 8",
+    "release_date": "2013-11-22",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_Between_Worlds"
+    ]
+  },
+  {
+    "order": 91,
+    "title": "Super Mario 3D World",
+    "platform": "Wii U",
+    "generation": "Gen 8",
+    "release_date": "2013-11-22",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Super Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": "Super Mario 3D World + Bowser's Fury",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Mario_3D_World",
+      "https://www.nintendolife.com/news/2025/06/12-free-switch-2-game-upgrades-are-now-live-here-are-the-full-patch-notes",
+      "https://en-americas-support.nintendo.com/app/answers/detail/a_id/54589/~/how-to-update-super-mario-3d-world-+-bowser's-fury"
+    ]
+  },
+  {
+    "order": 92,
+    "title": "Donkey Kong Country: Tropical Freeze",
+    "platform": "Wii U",
+    "generation": "Gen 8",
+    "release_date": "2014-02-21",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Donkey Kong",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": "Switch port",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donkey_Kong_Country:_Tropical_Freeze"
+    ]
+  },
+  {
+    "order": 93,
+    "title": "Bayonetta 2",
+    "platform": "Wii U",
+    "generation": "Gen 8",
+    "release_date": "2014-10-24",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Bayonetta",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": "Switch port",
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bayonetta_2"
+    ]
+  },
+  {
+    "order": 94,
+    "title": "Persona Q: Shadow of the Labyrinth",
+    "platform": "Nintendo 3DS",
+    "generation": "Gen 8",
+    "release_date": "2014-11-25",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Persona",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Persona_Q:_Shadow_of_the_Labyrinth"
+    ]
+  },
+  {
+    "order": 95,
+    "title": "Xenoblade Chronicles X",
+    "platform": "Wii U",
+    "generation": "Gen 8",
+    "release_date": "2015-12-04",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Xenoblade",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_X",
+      "https://www.engadget.com/gaming/nintendo/nintendo-announces-surprise-switch-2-version-of-sci-fi-rpg-xenoblade-chronicles-x-definitive-edition-153121689.html"
+    ]
+  },
+  {
+    "order": 96,
+    "title": "Fire Emblem Fates",
+    "platform": "Nintendo 3DS",
+    "generation": "Gen 8",
+    "release_date": "2016-02-19",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Fire Emblem",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fire_Emblem_Fates"
+    ]
+  },
+  {
+    "order": 97,
+    "title": "Kirby: Planet Robobot",
+    "platform": "Nintendo 3DS",
+    "generation": "Gen 8",
+    "release_date": "2016-06-10",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Kirby",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kirby:_Planet_Robobot"
+    ]
+  },
+  {
+    "order": 98,
+    "title": "Pokémon Sun and Moon",
+    "platform": "Nintendo 3DS",
+    "generation": "Gen 8",
+    "release_date": "2016-11-18",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Pokémon",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "emulator",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Sun_and_Moon"
+    ]
+  },
+  {
+    "order": 99,
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "platform": "Switch + Wii U",
+    "generation": "Switch",
+    "release_date": "2017-03-03",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild"
+    ]
+  },
+  {
+    "order": 100,
+    "title": "Super Mario Odyssey",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2017-10-27",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Super Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Mario_Odyssey",
+      "https://www.tweaktown.com/news/114465/super-mario-odyssey-native-pc-port-available-now-playable-from-start-to-finish-in-4k-at-60-fps/index.html"
+    ]
+  },
+  {
+    "order": 101,
+    "title": "Xenoblade Chronicles 2",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2017-12-01",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Xenoblade",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_2"
+    ]
+  },
+  {
+    "order": 102,
+    "title": "Fire Emblem: Three Houses",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2019-07-26",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Fire Emblem",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fire_Emblem:_Three_Houses"
+    ]
+  },
+  {
+    "order": 103,
+    "title": "Astral Chain",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2019-08-30",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Astral Chain",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Astral_Chain"
+    ]
+  },
+  {
+    "order": 104,
+    "title": "Luigi's Mansion 3",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2019-10-31",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Luigi's Mansion",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luigi%27s_Mansion_3"
+    ]
+  },
+  {
+    "order": 105,
+    "title": "Paper Mario: The Origami King",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2020-07-17",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Paper Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paper_Mario:_The_Origami_King"
+    ]
+  },
+  {
+    "order": 106,
+    "title": "Metroid Dread",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2021-10-08",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Metroid",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Metroid_Dread"
+    ]
+  },
+  {
+    "order": 107,
+    "title": "Pokémon Legends: Arceus",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2022-01-28",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Pokémon",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Legends:_Arceus"
+    ]
+  },
+  {
+    "order": 108,
+    "title": "Kirby and the Forgotten Land",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2022-03-25",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Kirby",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kirby_and_the_Forgotten_Land"
+    ]
+  },
+  {
+    "order": 109,
+    "title": "Xenoblade Chronicles 3",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2022-07-29",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Xenoblade",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Xenoblade_Chronicles_3"
+    ]
+  },
+  {
+    "order": 110,
+    "title": "Bayonetta 3",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2022-10-28",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Bayonetta",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bayonetta_3"
+    ]
+  },
+  {
+    "order": 111,
+    "title": "Pokémon Scarlet and Violet",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2022-11-18",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Pokémon",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Scarlet_and_Violet"
+    ]
+  },
+  {
+    "order": 112,
+    "title": "Fire Emblem Engage",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2023-01-20",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Fire Emblem",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fire_Emblem_Engage"
+    ]
+  },
+  {
+    "order": 113,
+    "title": "The Legend of Zelda: Tears of the Kingdom",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2023-05-12",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom"
+    ]
+  },
+  {
+    "order": 114,
+    "title": "Pikmin 4",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2023-07-21",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Pikmin",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pikmin_4"
+    ]
+  },
+  {
+    "order": 115,
+    "title": "Super Mario Bros. Wonder",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2023-10-20",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Super Mario",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Super_Mario_Bros._Wonder"
+    ]
+  },
+  {
+    "order": 116,
+    "title": "Emio – The Smiling Man: Famicom Detective Club",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2024-08-29",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Famicom Detective Club",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Emio_%E2%80%93_The_Smiling_Man:_Famicom_Detective_Club"
+    ]
+  },
+  {
+    "order": 117,
+    "title": "The Legend of Zelda: Echoes of Wisdom",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2024-09-26",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Echoes_of_Wisdom"
+    ]
+  },
+  {
+    "order": 118,
+    "title": "Mario & Luigi: Brothership",
+    "platform": "Switch",
+    "generation": "Switch",
+    "release_date": "2024-11-07",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Mario & Luigi",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mario_%26_Luigi:_Brothership"
+    ]
+  },
+  {
+    "order": 119,
+    "title": "Donkey Kong Bananza",
+    "platform": "Switch 2",
+    "generation": "Switch 2",
+    "release_date": "2025-07-17",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Donkey Kong",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": true
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donkey_Kong_Bananza"
+    ]
+  },
+  {
+    "order": 120,
+    "title": "Pokémon Legends: Z-A",
+    "platform": "Switch + Switch 2",
+    "generation": "Switch 2",
+    "release_date": "2025-10-16",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Pokémon",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pok%C3%A9mon_Legends:_Z-A"
+    ]
+  },
+  {
+    "order": 121,
+    "title": "Hyrule Warriors: Age of Imprisonment",
+    "platform": "Switch 2",
+    "generation": "Switch 2",
+    "release_date": "2025-11-06",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Zelda",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": true
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hyrule_Warriors:_Age_of_Imprisonment"
+    ]
+  },
+  {
+    "order": 122,
+    "title": "Metroid Prime 4: Beyond",
+    "platform": "Switch + Switch 2",
+    "generation": "Switch 2",
+    "release_date": "2025-12-04",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Metroid",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": false
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Metroid_Prime_4:_Beyond"
+    ]
+  },
+  {
+    "order": 123,
+    "title": "Splatoon Raiders",
+    "platform": "Switch 2",
+    "generation": "Switch 2",
+    "release_date": "2026-07-23",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Splatoon",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": true
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Splatoon_Raiders"
+    ]
+  },
+  {
+    "order": 124,
+    "title": "Fire Emblem: Fortune's Weave",
+    "platform": "Switch 2",
+    "generation": "Switch 2",
+    "release_date": "2026-09-17",
+    "release_date_precision": "day",
+    "release_region": "NA",
+    "series": "Fire Emblem",
+    "continues_from": null,
+    "how_to_play": [
+      {
+        "kind": "eshop",
+        "detail": null,
+        "switch2_only": true
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fire_Emblem:_Fortune%27s_Weave"
+    ]
+  }
+]

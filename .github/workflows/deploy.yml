@@ -1,0 +1,78 @@
+# Push-to-deploy for misc.kimnejudne.dev.
+#
+# Static files only: no build step beyond the two build.py scripts, no process, no nginx reload.
+# The build.py run is a gate: each one validates its games.json and re-embeds it in the page, so if
+# that changes any committed file, someone forgot to run it and the deploy stops.
+#
+# Rollback: revert the commit and push.
+
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-misc
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: pages are in sync with games.json
+        run: |
+          python3 nintendo-games/build.py
+          python3 playstation-games/build.py
+          git diff --exit-code || { echo "::error::run both build.py scripts and commit the result"; exit 1; }
+
+      - name: assemble site
+        run: |
+          mkdir -p site/nintendo-games site/playstation-games
+          cp index.html site/
+          cp nintendo-games/nintendo-exclusives-itinerary.html site/nintendo-games/index.html
+          cp nintendo-games/games.json site/nintendo-games/
+          cp playstation-games/playstation-exclusives-itinerary.html site/playstation-games/index.html
+          cp playstation-games/games.json site/playstation-games/
+
+      - name: ssh
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          SSH_KEY: ${{ secrets.SSH_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+        run: |
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/id_ed25519
+          printf '%s\n' "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/id_ed25519 ~/.ssh/known_hosts
+          cat > ~/.ssh/config <<EOF
+          Host droplet
+            HostName $SSH_HOST
+            User $SSH_USER
+            IdentityFile ~/.ssh/id_ed25519
+            IdentitiesOnly yes
+            BatchMode yes
+            StrictHostKeyChecking yes
+          EOF
+          chmod 600 ~/.ssh/config
+
+      - name: rsync
+        run: rsync -rltz --delete --chmod=D755,F644 site/ droplet:/var/www/misc/
+
+      - name: smoke
+        run: |
+          for path in / /nintendo-games/ /playstation-games/ /nintendo-games/games.json /playstation-games/games.json; do
+            curl -fsS -o /dev/null -w "GET $path -> %{http_code}\n" "https://misc.kimnejudne.dev$path"
+          done

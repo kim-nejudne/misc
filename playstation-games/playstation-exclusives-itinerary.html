@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>[hidden]{display:none!important} body{margin:0}</style>
+<title>Curated PlayStation Exclusives Itinerary</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Chakra+Petch:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one vertical play-order rail; each generation is a chapter with its own console-era hue; a sticky jump bar rides on top. Single dark look by choice. */
+:root {
+  color-scheme: dark;
+  --bg: #0a0c13;
+  --panel: #141824;
+  --line: #252b3d;
+  --fg: #e7e9f2;
+  --muted: #8f96ad;
+  --hl: #4da3ff;
+  /* PS1: light grey shell + the four classic logo colours */
+  --g5: #c9c2b4;
+  --s5: linear-gradient(90deg, #e8333b 0 25%, #f6c90e 25% 50%, #2fb36d 50% 75%, #3a8fe0 75%);
+  /* PS2: deep blue on black */
+  --g6: #6f8cff;
+  --s6: linear-gradient(90deg, #2747d6, #6f8cff 60%, #0d1236);
+  /* PS3: piano black + silver */
+  --g7: #d4dae4;
+  --s7: linear-gradient(90deg, #8a93a3, #f2f5fa 50%, #8a93a3);
+  /* PS4: PlayStation blue */
+  --g8: #3d8bff;
+  --s8: linear-gradient(90deg, #1f6fe8, #3d8bff);
+  /* PS5: white shell + blue light bar */
+  --g9: #eef3ff;
+  --s9: linear-gradient(90deg, #eef3ff 0 55%, #4d7cff 55%);
+  --f-display: "Silkscreen", "Courier New", monospace;
+  --f-body: "Chakra Petch", "Segoe UI", system-ui, sans-serif;
+  --f-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--f-body);
+  font-size: 15px;
+  line-height: 1.45;
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+body::after {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 20;
+  background: repeating-linear-gradient(to bottom, rgba(255,255,255,0.025) 0 1px, transparent 1px 3px);
+}
+.wrap {
+  max-width: 760px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+/* Header */
+header { padding-block: 40px 24px; }
+.eyebrow { font-family: var(--f-data); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+h1 {
+  font-family: var(--f-display); font-weight: 700; font-size: clamp(26px, 6.5vw, 44px);
+  line-height: 1.1; margin: 10px 0 14px; text-wrap: balance; letter-spacing: 0.01em;
+}
+h1 .bit { display: block; color: var(--hl); text-shadow: 3px 3px 0 #002a78; }
+.spectrum { display: flex; height: 6px; gap: 3px; margin-bottom: 20px; max-width: 280px; }
+.spectrum span { flex: 1; }
+.rules {
+  background: var(--panel); border: 1px solid var(--line);
+  padding: 14px 16px; display: grid; gap: 8px;
+}
+.rules h2 { font-family: var(--f-display); font-size: 12px; font-weight: 400; letter-spacing: 0.1em; margin: 0; color: var(--muted); }
+.rules ol { margin: 0; padding-left: 20px; display: grid; gap: 4px; font-size: 14px; }
+.rules li::marker { font-family: var(--f-data); color: var(--hl); }
+.rules b { font-weight: 600; }
+
+/* Sticky jump bar */
+.bar {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--line);
+}
+.bar .wrap { padding-block: 10px; display: grid; gap: 8px; }
+.jumps { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; }
+.jumps::-webkit-scrollbar { display: none; }
+.jumps a {
+  flex: 0 0 auto; text-decoration: none; color: var(--fg);
+  font-family: var(--f-display); font-size: 12px;
+  padding: 7px 10px 6px; border: 1px solid var(--line);
+  background: var(--s) bottom / 100% 3px no-repeat, var(--panel);
+  display: inline-flex; gap: 8px; align-items: center;
+}
+.jumps a:hover { border-color: var(--c); }
+.jumps a:focus-visible, button:focus-visible { outline: 2px solid var(--hl); outline-offset: 2px; }
+.jumps .n { font-family: var(--f-data); font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.filter {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  font-size: 13px; color: var(--muted);
+}
+.filter strong { color: var(--hl); font-weight: 600; }
+.filter button {
+  font: inherit; font-size: 12px; font-family: var(--f-data);
+  background: transparent; color: var(--fg); border: 1px solid var(--line); padding: 3px 8px; cursor: pointer;
+}
+.filter button:hover { border-color: var(--hl); }
+
+/* Generation chapters */
+main { padding-block: 8px 56px; }
+.gen { scroll-margin-top: 120px; padding-top: 32px; }
+.gen-head {
+  display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; align-items: end;
+  padding-bottom: 14px; margin-bottom: 6px;
+  background: var(--s) bottom / 100% 2px no-repeat;
+}
+.gen-tag {
+  grid-row: span 2; font-family: var(--f-display); font-weight: 700;
+  font-size: clamp(30px, 9vw, 46px); line-height: 0.9; color: var(--c);
+}
+.gen-head h2 { margin: 0; font-size: 18px; font-weight: 600; text-wrap: balance; min-width: 0; }
+.gen-sub { font-family: var(--f-data); font-size: 12px; color: var(--muted); }
+
+ol.games { list-style: none; margin: 0; padding: 0; position: relative; }
+ol.games::before {
+  content: ""; position: absolute; left: 21px; top: 0; bottom: 0; width: 2px;
+  background: repeating-linear-gradient(to bottom, var(--c) 0 6px, transparent 6px 10px); opacity: 0.45;
+}
+.game {
+  position: relative; display: grid; grid-template-columns: 44px 1fr; gap: 12px;
+  padding: 12px 0; transition: opacity 0.2s;
+}
+.num {
+  position: relative; z-index: 1; width: 44px; height: 30px; align-self: start;
+  display: grid; place-items: center;
+  background: var(--bg); border: 2px solid var(--c); color: var(--c);
+  font-family: var(--f-data); font-weight: 500; font-size: 14px; font-variant-numeric: tabular-nums;
+}
+.body { min-width: 0; display: grid; gap: 5px; }
+.title { font-size: 16.5px; font-weight: 600; line-height: 1.25; overflow-wrap: anywhere; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; font-family: var(--f-data); font-size: 12px; color: var(--muted); }
+.meta .plat { color: var(--fg); }
+.pal { color: var(--fg); border: 1px dashed var(--muted); padding: 0 5px; margin-left: 6px; font-size: 11px; }
+.series {
+  font: inherit; cursor: pointer; color: var(--fg);
+  background: var(--panel); border: 1px solid var(--line); padding: 2px 7px;
+}
+.series:hover { border-color: var(--c); }
+.series[aria-pressed="true"] { border-color: var(--hl); color: var(--hl); }
+.link {
+  font-size: 12.5px; color: var(--c); display: flex; gap: 6px; align-items: baseline;
+}
+.link::before { content: "\25B8"; font-size: 11px; }
+
+body.filtering .game:not(.match) { opacity: 0.22; }
+body.filtering .game.match .num { background: var(--hl); border-color: var(--hl); color: #001634; }
+body.filtering .gen.empty .gen-head { opacity: 0.35; }
+
+footer { border-top: 1px solid var(--line); padding-block: 20px 40px; font-family: var(--f-data); font-size: 12px; color: var(--muted); }
+
+@media (max-width: 420px) {
+  .game { grid-template-columns: 40px 1fr; gap: 10px; }
+  .num { width: 40px; font-size: 13px; }
+  ol.games::before { left: 19px; }
+  .title { font-size: 15.5px; }
+}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <div class="eyebrow" id="eyebrow"></div>
+  <h1><span class="bit">The Curated</span>PlayStation Exclusives Itinerary</h1>
+  <div class="spectrum" aria-hidden="true">
+    <span style="background:var(--s5)"></span><span style="background:var(--s6)"></span><span style="background:var(--s7)"></span><span style="background:var(--s8)"></span><span style="background:var(--s9)"></span>
+  </div>
+  <section class="rules" aria-label="How this order was built">
+    <h2>HOW THE ORDER WAS BUILT</h2>
+    <ol>
+      <li><b>PlayStation exclusives at launch.</b> When each game first came out, anywhere in the world, it was on PlayStation home consoles only. A same-day PC release is allowed; a same-day release on any other console rules it out. Later ports, remasters and remakes don't count against it. No PSP or Vita games.</li>
+      <li><b>Original, English, single-player story games.</b> Each game appears once, as its original release, never as a remake or remaster. It had an official English release.</li>
+      <li><b>Console generation first.</b> Each game sits in the generation of its original platform. Games that launched on two PlayStation generations at once go to the newer console.</li>
+      <li><b>Release order within a generation,</b> by North American release date. <span class="pal">PAL</span> marks a game whose only English release was in Europe/Australia.</li>
+      <li><b>Strict story continuations stay back-to-back</b> inside a generation. Sequels from a later generation stay at their own dates.</li>
+    </ol>
+  </section>
+</header>
+
+<nav class="bar" aria-label="Jump to generation">
+  <div class="wrap">
+    <div class="jumps" id="jumps"></div>
+    <div class="filter" id="filter" hidden>
+      <span>Highlighting <strong id="fName"></strong> · <span id="fCount"></span></span>
+      <button type="button" id="fClear">Clear</button>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="timeline"></main>
+
+<footer class="wrap">Tap a series tag to highlight that series across the timeline. Dates are North American releases of the original version, or the European/Australian date where marked PAL.</footer>
+
+<!-- Generated from games.json by build.py. Edit games.json, then run: python3 build.py -->
+<script id="games-data" type="application/json">[{"order": 1, "title": "Resident Evil", "platform": "PS1", "generation": 5, "release_date": "1996-04-01", "release_region": "NA", "series": "Resident Evil", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)"]}, {"order": 2, "title": "Crash Bandicoot", "platform": "PS1", "generation": 5, "release_date": "1996-09-09", "release_region": "NA", "series": "Crash Bandicoot", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)"]}, {"order": 3, "title": "Suikoden", "platform": "PS1", "generation": 5, "release_date": "1996-12-23", "release_region": "NA", "series": "Suikoden", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Suikoden_(video_game)"]}, {"order": 4, "title": "Final Fantasy VII", "platform": "PS1", "generation": 5, "release_date": "1997-09-07", "release_region": "NA", "series": "Final Fantasy", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Final_Fantasy_VII"]}, {"order": 5, "title": "Oddworld: Abe's Oddysee", "platform": "PS1", "generation": 5, "release_date": "1997-09-18", "release_region": "NA", "series": "Oddworld", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Oddworld:_Abe's_Oddysee"]}, {"order": 6, "title": "Castlevania: Symphony of the Night", "platform": "PS1", "generation": 5, "release_date": "1997-10-03", "release_region": "NA", "series": "Castlevania", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Castlevania:_Symphony_of_the_Night"]}, {"order": 7, "title": "Crash Bandicoot 2: Cortex Strikes Back", "platform": "PS1", "generation": 5, "release_date": "1997-11-06", "release_region": "NA", "series": "Crash Bandicoot", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Crash_Bandicoot_2:_Cortex_Strikes_Back"]}, {"order": 8, "title": "Crash Bandicoot: Warped", "platform": "PS1", "generation": 5, "release_date": "1998-11-03", "release_region": "NA", "series": "Crash Bandicoot", "continues_from": "Crash Bandicoot 2: Cortex Strikes Back", "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Crash_Bandicoot:_Warped"]}, {"order": 9, "title": "Resident Evil 2", "platform": "PS1", "generation": 5, "release_date": "1998-01-21", "release_region": "NA", "series": "Resident Evil", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Resident_Evil_2"]}, {"order": 10, "title": "Final Fantasy Tactics", "platform": "PS1", "generation": 5, "release_date": "1998-01-28", "release_region": "NA", "series": "Final Fantasy", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Final_Fantasy_Tactics"]}, {"order": 11, "title": "Spyro the Dragon", "platform": "PS1", "generation": 5, "release_date": "1998-09-09", "release_region": "NA", "series": "Spyro", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Spyro_the_Dragon"]}, {"order": 12, "title": "Parasite Eve", "platform": "PS1", "generation": 5, "release_date": "1998-09-10", "release_region": "NA", "series": "Parasite Eve", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Parasite_Eve_(video_game)"]}, {"order": 13, "title": "Metal Gear Solid", "platform": "PS1", "generation": 5, "release_date": "1998-10-20", "release_region": "NA", "series": "Metal Gear", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Metal_Gear_Solid_(video_game)"]}, {"order": 14, "title": "Xenogears", "platform": "PS1", "generation": 5, "release_date": "1998-10-20", "release_region": "NA", "series": "Xenogears", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Xenogears"]}, {"order": 15, "title": "Silent Hill", "platform": "PS1", "generation": 5, "release_date": "1999-02-23", "release_region": "NA", "series": "Silent Hill", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Silent_Hill_(video_game)", "https://www.silenthillmemories.net/sh1/versions_en.htm"]}, {"order": 16, "title": "Legacy of Kain: Soul Reaver", "platform": "PS1", "generation": 5, "release_date": "1999-08-16", "release_region": "NA", "series": "Legacy of Kain", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Legacy_of_Kain:_Soul_Reaver"]}, {"order": 17, "title": "Final Fantasy VIII", "platform": "PS1", "generation": 5, "release_date": "1999-09-09", "release_region": "NA", "series": "Final Fantasy", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Final_Fantasy_VIII"]}, {"order": 18, "title": "Suikoden II", "platform": "PS1", "generation": 5, "release_date": "1999-09-29", "release_region": "NA", "series": "Suikoden", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Suikoden_II"]}, {"order": 19, "title": "Spyro 2: Ripto's Rage!", "platform": "PS1", "generation": 5, "release_date": "1999-11-02", "release_region": "NA", "series": "Spyro", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Spyro_2:_Ripto's_Rage!"]}, {"order": 20, "title": "Resident Evil 3: Nemesis", "platform": "PS1", "generation": 5, "release_date": "1999-11-11", "release_region": "NA", "series": "Resident Evil", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Resident_Evil_3:_Nemesis"]}, {"order": 21, "title": "Vagrant Story", "platform": "PS1", "generation": 5, "release_date": "2000-05-16", "release_region": "NA", "series": "Vagrant Story", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Vagrant_Story"]}, {"order": 22, "title": "The Legend of Dragoon", "platform": "PS1", "generation": 5, "release_date": "2000-06-13", "release_region": "NA", "series": "The Legend of Dragoon", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/The_Legend_of_Dragoon"]}, {"order": 23, "title": "Chrono Cross", "platform": "PS1", "generation": 5, "release_date": "2000-08-15", "release_region": "NA", "series": "Chrono", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Chrono_Cross"]}, {"order": 24, "title": "Valkyrie Profile", "platform": "PS1", "generation": 5, "release_date": "2000-08-29", "release_region": "NA", "series": "Valkyrie Profile", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Valkyrie_Profile_(video_game)"]}, {"order": 25, "title": "Spyro: Year of the Dragon", "platform": "PS1", "generation": 5, "release_date": "2000-10-10", "release_region": "NA", "series": "Spyro", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Spyro:_Year_of_the_Dragon"]}, {"order": 26, "title": "Final Fantasy IX", "platform": "PS1", "generation": 5, "release_date": "2000-11-14", "release_region": "NA", "series": "Final Fantasy", "continues_from": null, "launch_platforms": ["PS1"], "sources": ["https://en.wikipedia.org/wiki/Final_Fantasy_IX"]}, {"order": 27, "title": "Ico", "platform": "PS2", "generation": 6, "release_date": "2001-09-25", "release_region": "NA", "series": "Team Ico", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Ico"]}, {"order": 28, "title": "Silent Hill 2", "platform": "PS2", "generation": 6, "release_date": "2001-09-25", "release_region": "NA", "series": "Silent Hill", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Silent_Hill_2"]}, {"order": 29, "title": "Devil May Cry", "platform": "PS2", "generation": 6, "release_date": "2001-10-17", "release_region": "NA", "series": "Devil May Cry", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Devil_May_Cry_(video_game)"]}, {"order": 30, "title": "Grand Theft Auto III", "platform": "PS2", "generation": 6, "release_date": "2001-10-23", "release_region": "NA", "series": "Grand Theft Auto", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Grand_Theft_Auto_III", "https://www.igrandtheftauto.com/gta3/general-details"]}, {"order": 31, "title": "Metal Gear Solid 2: Sons of Liberty", "platform": "PS2", "generation": 6, "release_date": "2001-11-13", "release_region": "NA", "series": "Metal Gear", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Metal_Gear_Solid_2:_Sons_of_Liberty"]}, {"order": 32, "title": "Jak and Daxter: The Precursor Legacy", "platform": "PS2", "generation": 6, "release_date": "2001-12-04", "release_region": "NA", "series": "Jak and Daxter", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Jak_and_Daxter:_The_Precursor_Legacy", "https://www.giantbomb.com/jak-and-daxter-the-precursor-legacy/3030-14623/releases/"]}, {"order": 33, "title": "Jak II", "platform": "PS2", "generation": 6, "release_date": "2003-10-14", "release_region": "NA", "series": "Jak and Daxter", "continues_from": "Jak and Daxter: The Precursor Legacy", "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Jak_II"]}, {"order": 34, "title": "Final Fantasy X", "platform": "PS2", "generation": 6, "release_date": "2001-12-18", "release_region": "NA", "series": "Final Fantasy", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Final_Fantasy_X", "https://worthplaying.com/article/2001/12/18/news/1591-final-fantasy-x-ships"]}, {"order": 35, "title": "Kingdom Hearts", "platform": "PS2", "generation": 6, "release_date": "2002-09-17", "release_region": "NA", "series": "Kingdom Hearts", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Kingdom_Hearts_(video_game)"]}, {"order": 36, "title": "Sly Cooper and the Thievius Raccoonus", "platform": "PS2", "generation": 6, "release_date": "2002-09-24", "release_region": "NA", "series": "Sly Cooper", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Sly_Cooper_and_the_Thievius_Raccoonus"]}, {"order": 37, "title": "Ratchet & Clank", "platform": "PS2", "generation": 6, "release_date": "2002-11-06", "release_region": "NA", "series": "Ratchet & Clank", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Ratchet_%26_Clank_(2002_video_game)", "https://sony.mediaroom.com/2002-11-06-Ratchet-Clank-Explodes-Onto-PlayStation-2-Just-in-Time-For-The-Holiday-Season", "https://www.psu.com/games/ratchet-clank/"]}, {"order": 38, "title": "Xenosaga Episode I: Der Wille zur Macht", "platform": "PS2", "generation": 6, "release_date": "2003-02-25", "release_region": "NA", "series": "Xenosaga", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Xenosaga_Episode_I"]}, {"order": 39, "title": "Xenosaga Episode II: Jenseits von Gut und Böse", "platform": "PS2", "generation": 6, "release_date": "2005-02-15", "release_region": "NA", "series": "Xenosaga", "continues_from": "Xenosaga Episode I: Der Wille zur Macht", "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Xenosaga_Episode_II"]}, {"order": 40, "title": "Ratchet & Clank: Going Commando", "platform": "PS2", "generation": 6, "release_date": "2003-11-11", "release_region": "NA", "series": "Ratchet & Clank", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Going_Commando"]}, {"order": 41, "title": "Sly 2: Band of Thieves", "platform": "PS2", "generation": 6, "release_date": "2004-09-14", "release_region": "NA", "series": "Sly Cooper", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Sly_2:_Band_of_Thieves"]}, {"order": 42, "title": "Shin Megami Tensei: Nocturne", "platform": "PS2", "generation": 6, "release_date": "2004-10-12", "release_region": "NA", "series": "Shin Megami Tensei", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Shin_Megami_Tensei_III:_Nocturne"]}, {"order": 43, "title": "Grand Theft Auto: San Andreas", "platform": "PS2", "generation": 6, "release_date": "2004-10-26", "release_region": "NA", "series": "Grand Theft Auto", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas"]}, {"order": 44, "title": "Ratchet & Clank: Up Your Arsenal", "platform": "PS2", "generation": 6, "release_date": "2004-11-02", "release_region": "NA", "series": "Ratchet & Clank", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Up_Your_Arsenal"]}, {"order": 45, "title": "Jak 3", "platform": "PS2", "generation": 6, "release_date": "2004-11-09", "release_region": "NA", "series": "Jak and Daxter", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Jak_3"]}, {"order": 46, "title": "Metal Gear Solid 3: Snake Eater", "platform": "PS2", "generation": 6, "release_date": "2004-11-17", "release_region": "NA", "series": "Metal Gear", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Metal_Gear_Solid_3:_Snake_Eater"]}, {"order": 47, "title": "God of War", "platform": "PS2", "generation": 6, "release_date": "2005-03-22", "release_region": "NA", "series": "God of War", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/God_of_War_(2005_video_game)"]}, {"order": 48, "title": "Shin Megami Tensei: Digital Devil Saga", "platform": "PS2", "generation": 6, "release_date": "2005-04-05", "release_region": "NA", "series": "Shin Megami Tensei", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Shin_Megami_Tensei:_Digital_Devil_Saga"]}, {"order": 49, "title": "Shin Megami Tensei: Digital Devil Saga 2", "platform": "PS2", "generation": 6, "release_date": "2005-10-03", "release_region": "NA", "series": "Shin Megami Tensei", "continues_from": "Shin Megami Tensei: Digital Devil Saga", "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Shin_Megami_Tensei:_Digital_Devil_Saga"]}, {"order": 50, "title": "Sly 3: Honor Among Thieves", "platform": "PS2", "generation": 6, "release_date": "2005-09-26", "release_region": "NA", "series": "Sly Cooper", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Sly_3:_Honor_Among_Thieves"]}, {"order": 51, "title": "Shadow of the Colossus", "platform": "PS2", "generation": 6, "release_date": "2005-10-18", "release_region": "NA", "series": "Team Ico", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Shadow_of_the_Colossus"]}, {"order": 52, "title": "Dragon Quest VIII: Journey of the Cursed King", "platform": "PS2", "generation": 6, "release_date": "2005-11-15", "release_region": "NA", "series": "Dragon Quest", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Dragon_Quest_VIII"]}, {"order": 53, "title": "Kingdom Hearts II", "platform": "PS2", "generation": 6, "release_date": "2006-03-28", "release_region": "NA", "series": "Kingdom Hearts", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Kingdom_Hearts_II"]}, {"order": 54, "title": "Okami", "platform": "PS2", "generation": 6, "release_date": "2006-09-19", "release_region": "NA", "series": "Okami", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/%C5%8Ckami"]}, {"order": 55, "title": "Final Fantasy XII", "platform": "PS2", "generation": 6, "release_date": "2006-10-31", "release_region": "NA", "series": "Final Fantasy", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Final_Fantasy_XII"]}, {"order": 56, "title": "God of War II", "platform": "PS2", "generation": 6, "release_date": "2007-03-13", "release_region": "NA", "series": "God of War", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/God_of_War_II"]}, {"order": 57, "title": "Persona 3", "platform": "PS2", "generation": 6, "release_date": "2007-08-14", "release_region": "NA", "series": "Persona", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Persona_3"]}, {"order": 58, "title": "Persona 4", "platform": "PS2", "generation": 6, "release_date": "2008-12-09", "release_region": "NA", "series": "Persona", "continues_from": null, "launch_platforms": ["PS2"], "sources": ["https://en.wikipedia.org/wiki/Persona_4"]}, {"order": 59, "title": "Heavenly Sword", "platform": "PS3", "generation": 7, "release_date": "2007-09-12", "release_region": "NA", "series": "Heavenly Sword", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Heavenly_Sword"]}, {"order": 60, "title": "Folklore", "platform": "PS3", "generation": 7, "release_date": "2007-10-09", "release_region": "NA", "series": "Folklore", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Folklore_(video_game)"]}, {"order": 61, "title": "Ratchet & Clank Future: Tools of Destruction", "platform": "PS3", "generation": 7, "release_date": "2007-10-23", "release_region": "NA", "series": "Ratchet & Clank", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Ratchet_%26_Clank_Future:_Tools_of_Destruction"]}, {"order": 62, "title": "Uncharted: Drake's Fortune", "platform": "PS3", "generation": 7, "release_date": "2007-11-19", "release_region": "NA", "series": "Uncharted", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Uncharted:_Drake%27s_Fortune"]}, {"order": 63, "title": "Metal Gear Solid 4: Guns of the Patriots", "platform": "PS3", "generation": 7, "release_date": "2008-06-12", "release_region": "NA", "series": "Metal Gear", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Metal_Gear_Solid_4:_Guns_of_the_Patriots"]}, {"order": 64, "title": "Valkyria Chronicles", "platform": "PS3", "generation": 7, "release_date": "2008-11-04", "release_region": "NA", "series": "Valkyria Chronicles", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Valkyria_Chronicles_(video_game)"]}, {"order": 65, "title": "inFAMOUS", "platform": "PS3", "generation": 7, "release_date": "2009-05-26", "release_region": "NA", "series": "inFAMOUS", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Infamous_(video_game)"]}, {"order": 66, "title": "Demon's Souls", "platform": "PS3", "generation": 7, "release_date": "2009-10-06", "release_region": "NA", "series": "Souls", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Demon%27s_Souls"]}, {"order": 67, "title": "Uncharted 2: Among Thieves", "platform": "PS3", "generation": 7, "release_date": "2009-10-13", "release_region": "NA", "series": "Uncharted", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Uncharted_2:_Among_Thieves"]}, {"order": 68, "title": "Ratchet & Clank Future: A Crack in Time", "platform": "PS3", "generation": 7, "release_date": "2009-10-27", "release_region": "NA", "series": "Ratchet & Clank", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Ratchet_%26_Clank_Future:_A_Crack_in_Time"]}, {"order": 69, "title": "Heavy Rain", "platform": "PS3", "generation": 7, "release_date": "2010-02-23", "release_region": "NA", "series": "Quantic Dream", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Heavy_Rain"]}, {"order": 70, "title": "Final Fantasy XIII", "platform": "PS3", "generation": 7, "release_date": "2010-03-09", "release_region": "NA", "series": "Final Fantasy", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Final_Fantasy_XIII"]}, {"order": 71, "title": "God of War III", "platform": "PS3", "generation": 7, "release_date": "2010-03-16", "release_region": "NA", "series": "God of War", "continues_from": "God of War II", "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/God_of_War_III"]}, {"order": 72, "title": "inFAMOUS 2", "platform": "PS3", "generation": 7, "release_date": "2011-06-07", "release_region": "NA", "series": "inFAMOUS", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Infamous_2"]}, {"order": 73, "title": "Uncharted 3: Drake's Deception", "platform": "PS3", "generation": 7, "release_date": "2011-11-01", "release_region": "NA", "series": "Uncharted", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Uncharted_3:_Drake%27s_Deception"]}, {"order": 74, "title": "Journey", "platform": "PS3", "generation": 7, "release_date": "2012-03-13", "release_region": "NA", "series": "Journey", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Journey_(2012_video_game)"]}, {"order": 75, "title": "Sly Cooper: Thieves in Time", "platform": "PS3", "generation": 7, "release_date": "2013-02-05", "release_region": "NA", "series": "Sly Cooper", "continues_from": null, "launch_platforms": ["PS3", "PS Vita"], "sources": ["https://en.wikipedia.org/wiki/Sly_Cooper:_Thieves_in_Time"]}, {"order": 76, "title": "The Last of Us", "platform": "PS3", "generation": 7, "release_date": "2013-06-14", "release_region": "NA", "series": "The Last of Us", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/The_Last_of_Us_(video_game)"]}, {"order": 77, "title": "Tales of Xillia", "platform": "PS3", "generation": 7, "release_date": "2013-08-06", "release_region": "NA", "series": "Tales", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Tales_of_Xillia", "https://game.watch.impress.co.jp/docs/news/449274.html", "https://www.sie.com/en/corporate/release/2011/110528.html"]}, {"order": 78, "title": "Puppeteer", "platform": "PS3", "generation": 7, "release_date": "2013-09-10", "release_region": "NA", "series": "Puppeteer", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Puppeteer_(video_game)"]}, {"order": 79, "title": "Beyond: Two Souls", "platform": "PS3", "generation": 7, "release_date": "2013-10-08", "release_region": "NA", "series": "Quantic Dream", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Beyond:_Two_Souls"]}, {"order": 80, "title": "Ratchet & Clank: Into the Nexus", "platform": "PS3", "generation": 7, "release_date": "2013-11-12", "release_region": "NA", "series": "Ratchet & Clank", "continues_from": null, "launch_platforms": ["PS3"], "sources": ["https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Into_the_Nexus"]}, {"order": 81, "title": "inFAMOUS Second Son", "platform": "PS4", "generation": 8, "release_date": "2014-03-21", "release_region": "NA", "series": "inFAMOUS", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/Infamous_Second_Son"]}, {"order": 82, "title": "Bloodborne", "platform": "PS4", "generation": 8, "release_date": "2015-03-24", "release_region": "NA", "series": "Souls", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/Bloodborne"]}, {"order": 83, "title": "Until Dawn", "platform": "PS4", "generation": 8, "release_date": "2015-08-25", "release_region": "NA", "series": "Until Dawn", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/Until_Dawn"]}, {"order": 84, "title": "Firewatch", "platform": "PS4", "generation": 8, "release_date": "2016-02-09", "release_region": "NA", "series": "Firewatch", "continues_from": null, "launch_platforms": ["PS4", "PC"], "sources": ["https://en.wikipedia.org/wiki/Firewatch"]}, {"order": 85, "title": "Uncharted 4: A Thief's End", "platform": "PS4", "generation": 8, "release_date": "2016-05-10", "release_region": "NA", "series": "Uncharted", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/Uncharted_4:_A_Thief%27s_End"]}, {"order": 86, "title": "The Last Guardian", "platform": "PS4", "generation": 8, "release_date": "2016-12-06", "release_region": "NA", "series": "Team Ico", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/The_Last_Guardian"]}, {"order": 87, "title": "Yakuza 0", "platform": "PS3 + PS4", "generation": 8, "release_date": "2017-01-24", "release_region": "NA", "series": "Yakuza", "continues_from": null, "launch_platforms": ["PS3", "PS4"], "sources": ["https://en.wikipedia.org/wiki/Yakuza_0"]}, {"order": 88, "title": "Nioh", "platform": "PS4", "generation": 8, "release_date": "2017-02-07", "release_region": "NA", "series": "Nioh", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/Nioh"]}, {"order": 89, "title": "Horizon Zero Dawn", "platform": "PS4", "generation": 8, "release_date": "2017-02-28", "release_region": "NA", "series": "Horizon", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/Horizon_Zero_Dawn"]}, {"order": 90, "title": "NieR:Automata", "platform": "PS4", "generation": 8, "release_date": "2017-03-07", "release_region": "NA", "series": "NieR", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/Nier:_Automata"]}, {"order": 91, "title": "Persona 5", "platform": "PS3 + PS4", "generation": 8, "release_date": "2017-04-04", "release_region": "NA", "series": "Persona", "continues_from": null, "launch_platforms": ["PS3", "PS4"], "sources": ["https://en.wikipedia.org/wiki/Persona_5"]}, {"order": 92, "title": "What Remains of Edith Finch", "platform": "PS4", "generation": 8, "release_date": "2017-04-25", "release_region": "NA", "series": "Edith Finch", "continues_from": null, "launch_platforms": ["PS4", "PC"], "sources": ["https://en.wikipedia.org/wiki/What_Remains_of_Edith_Finch"]}, {"order": 93, "title": "Hellblade: Senua's Sacrifice", "platform": "PS4", "generation": 8, "release_date": "2017-08-08", "release_region": "NA", "series": "Hellblade", "continues_from": null, "launch_platforms": ["PS4", "PC"], "sources": ["https://en.wikipedia.org/wiki/Hellblade:_Senua%27s_Sacrifice"]}, {"order": 94, "title": "Uncharted: The Lost Legacy", "platform": "PS4", "generation": 8, "release_date": "2017-08-22", "release_region": "NA", "series": "Uncharted", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/Uncharted:_The_Lost_Legacy"]}, {"order": 95, "title": "Yakuza 6: The Song of Life", "platform": "PS4", "generation": 8, "release_date": "2018-04-17", "release_region": "NA", "series": "Yakuza", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/Yakuza_6:_The_Song_of_Life"]}, {"order": 96, "title": "God of War (2018)", "platform": "PS4", "generation": 8, "release_date": "2018-04-20", "release_region": "NA", "series": "God of War", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/God_of_War_(2018_video_game)"]}, {"order": 97, "title": "Detroit: Become Human", "platform": "PS4", "generation": 8, "release_date": "2018-05-25", "release_region": "NA", "series": "Quantic Dream", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/Detroit:_Become_Human"]}, {"order": 98, "title": "Marvel's Spider-Man", "platform": "PS4", "generation": 8, "release_date": "2018-09-07", "release_region": "NA", "series": "Marvel's Spider-Man", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/Spider-Man_(2018_video_game)"]}, {"order": 99, "title": "Days Gone", "platform": "PS4", "generation": 8, "release_date": "2019-04-26", "release_region": "NA", "series": "Days Gone", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/Days_Gone"]}, {"order": 100, "title": "Judgment", "platform": "PS4", "generation": 8, "release_date": "2019-06-25", "release_region": "NA", "series": "Yakuza", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/Judgment_(video_game)"]}, {"order": 101, "title": "Death Stranding", "platform": "PS4", "generation": 8, "release_date": "2019-11-08", "release_region": "NA", "series": "Death Stranding", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/Death_Stranding"]}, {"order": 102, "title": "The Last of Us Part II", "platform": "PS4", "generation": 8, "release_date": "2020-06-19", "release_region": "NA", "series": "The Last of Us", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/The_Last_of_Us_Part_II"]}, {"order": 103, "title": "Ghost of Tsushima", "platform": "PS4", "generation": 8, "release_date": "2020-07-17", "release_region": "NA", "series": "Ghost of", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/Ghost_of_Tsushima"]}, {"order": 104, "title": "13 Sentinels: Aegis Rim", "platform": "PS4", "generation": 8, "release_date": "2020-09-22", "release_region": "NA", "series": "13 Sentinels", "continues_from": null, "launch_platforms": ["PS4"], "sources": ["https://en.wikipedia.org/wiki/13_Sentinels:_Aegis_Rim"]}, {"order": 105, "title": "Marvel's Spider-Man: Miles Morales", "platform": "PS4 + PS5", "generation": 9, "release_date": "2020-11-12", "release_region": "NA", "series": "Marvel's Spider-Man", "continues_from": null, "launch_platforms": ["PS4", "PS5"], "sources": ["https://en.wikipedia.org/wiki/Spider-Man:_Miles_Morales"]}, {"order": 106, "title": "Returnal", "platform": "PS5", "generation": 9, "release_date": "2021-04-30", "release_region": "NA", "series": "Returnal", "continues_from": null, "launch_platforms": ["PS5"], "sources": ["https://en.wikipedia.org/wiki/Returnal"]}, {"order": 107, "title": "Ratchet & Clank: Rift Apart", "platform": "PS5", "generation": 9, "release_date": "2021-06-11", "release_region": "NA", "series": "Ratchet & Clank", "continues_from": null, "launch_platforms": ["PS5"], "sources": ["https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Rift_Apart"]}, {"order": 108, "title": "Deathloop", "platform": "PS5", "generation": 9, "release_date": "2021-09-14", "release_region": "NA", "series": "Deathloop", "continues_from": null, "launch_platforms": ["PS5", "PC"], "sources": ["https://en.wikipedia.org/wiki/Deathloop"]}, {"order": 109, "title": "Kena: Bridge of Spirits", "platform": "PS4 + PS5", "generation": 9, "release_date": "2021-09-21", "release_region": "NA", "series": "Kena", "continues_from": null, "launch_platforms": ["PS4", "PS5", "PC"], "sources": ["https://en.wikipedia.org/wiki/Kena:_Bridge_of_Spirits"]}, {"order": 110, "title": "Horizon Forbidden West", "platform": "PS4 + PS5", "generation": 9, "release_date": "2022-02-18", "release_region": "NA", "series": "Horizon", "continues_from": null, "launch_platforms": ["PS4", "PS5"], "sources": ["https://en.wikipedia.org/wiki/Horizon_Forbidden_West"]}, {"order": 111, "title": "Ghostwire: Tokyo", "platform": "PS5", "generation": 9, "release_date": "2022-03-25", "release_region": "NA", "series": "Ghostwire", "continues_from": null, "launch_platforms": ["PS5", "PC"], "sources": ["https://en.wikipedia.org/wiki/Ghostwire:_Tokyo"]}, {"order": 112, "title": "Stray", "platform": "PS4 + PS5", "generation": 9, "release_date": "2022-07-19", "release_region": "NA", "series": "Stray", "continues_from": null, "launch_platforms": ["PS4", "PS5", "PC"], "sources": ["https://en.wikipedia.org/wiki/Stray_(video_game)"]}, {"order": 113, "title": "God of War Ragnarök", "platform": "PS4 + PS5", "generation": 9, "release_date": "2022-11-09", "release_region": "NA", "series": "God of War", "continues_from": null, "launch_platforms": ["PS4", "PS5"], "sources": ["https://en.wikipedia.org/wiki/God_of_War_Ragnar%C3%B6k"]}, {"order": 114, "title": "Final Fantasy XVI", "platform": "PS5", "generation": 9, "release_date": "2023-06-22", "release_region": "NA", "series": "Final Fantasy", "continues_from": null, "launch_platforms": ["PS5"], "sources": ["https://en.wikipedia.org/wiki/Final_Fantasy_XVI"]}, {"order": 115, "title": "Marvel's Spider-Man 2", "platform": "PS5", "generation": 9, "release_date": "2023-10-20", "release_region": "NA", "series": "Marvel's Spider-Man", "continues_from": null, "launch_platforms": ["PS5"], "sources": ["https://en.wikipedia.org/wiki/Spider-Man_2_(2023_video_game)"]}, {"order": 116, "title": "Rise of the Ronin", "platform": "PS5", "generation": 9, "release_date": "2024-03-22", "release_region": "NA", "series": "Rise of the Ronin", "continues_from": null, "launch_platforms": ["PS5"], "sources": ["https://en.wikipedia.org/wiki/Rise_of_the_Ronin"]}, {"order": 117, "title": "Stellar Blade", "platform": "PS5", "generation": 9, "release_date": "2024-04-26", "release_region": "NA", "series": "Stellar Blade", "continues_from": null, "launch_platforms": ["PS5"], "sources": ["https://en.wikipedia.org/wiki/Stellar_Blade"]}, {"order": 118, "title": "Black Myth: Wukong", "platform": "PS5", "generation": 9, "release_date": "2024-08-20", "release_region": "NA", "series": "Black Myth", "continues_from": null, "launch_platforms": ["PS5", "PC"], "sources": ["https://en.wikipedia.org/wiki/Black_Myth:_Wukong"]}, {"order": 119, "title": "Astro Bot", "platform": "PS5", "generation": 9, "release_date": "2024-09-06", "release_region": "NA", "series": "Astro Bot", "continues_from": null, "launch_platforms": ["PS5"], "sources": ["https://en.wikipedia.org/wiki/Astro_Bot"]}, {"order": 120, "title": "Death Stranding 2: On the Beach", "platform": "PS5", "generation": 9, "release_date": "2025-06-26", "release_region": "NA", "series": "Death Stranding", "continues_from": null, "launch_platforms": ["PS5"], "sources": ["https://en.wikipedia.org/wiki/Death_Stranding_2:_On_the_Beach"]}, {"order": 121, "title": "Ghost of Yōtei", "platform": "PS5", "generation": 9, "release_date": "2025-10-02", "release_region": "NA", "series": "Ghost of", "continues_from": null, "launch_platforms": ["PS5"], "sources": ["https://en.wikipedia.org/wiki/Ghost_of_Y%C5%8Dtei"]}, {"order": 122, "title": "Saros", "platform": "PS5", "generation": 9, "release_date": "2026-04-30", "release_region": "NA", "series": "Saros", "continues_from": null, "launch_platforms": ["PS5"], "sources": ["https://en.wikipedia.org/wiki/Saros_(video_game)", "https://sonyinteractive.com/en/press-releases/2026/saros-launches-worldwide-exclusively-on-playstation5/", "https://blog.playstation.com/2025/09/24/saros-launches-march-20-on-ps5-first-look-at-gameplay-from-todays-state-of-play"]}, {"order": 123, "title": "Marvel's Wolverine", "platform": "PS5", "generation": 9, "release_date": "2026-09-15", "release_region": "NA", "series": "Marvel's Wolverine", "continues_from": null, "launch_platforms": ["PS5"], "sources": ["https://en.wikipedia.org/wiki/Marvel%27s_Wolverine", "https://www.psu.com/reviews/marvels-wolverine-review-ps5/"]}, {"order": 124, "title": "Phantom Blade Zero", "platform": "PS5", "generation": 9, "release_date": "2026-10-29", "release_region": "NA", "series": "Phantom Blade", "continues_from": null, "launch_platforms": ["PS5", "PC"], "sources": ["https://en.wikipedia.org/wiki/Phantom_Blade_Zero", "https://www.notebookcheck.net/Phantom-Blade-Zero-confirms-October-release-date-on-PS5-and-PC.1368567.0.html"]}]</script>
+<script>
+const GAMES = JSON.parse(document.getElementById("games-data").textContent);
+const GENS = [
+  { gen: 5, id: "gen5", tag: "GEN 5", name: "PlayStation" },
+  { gen: 6, id: "gen6", tag: "GEN 6", name: "PlayStation 2" },
+  { gen: 7, id: "gen7", tag: "GEN 7", name: "PlayStation 3" },
+  { gen: 8, id: "gen8", tag: "GEN 8", name: "PlayStation 4" },
+  { gen: 9, id: "gen9", tag: "GEN 9", name: "PlayStation 5" }
+].map(g => ({ ...g, games: GAMES.filter(x => x.generation === g.gen) }));
+
+const MONTHS = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const fmt = d => { const [y, m, day] = d.split("-"); return MONTHS[+m - 1] + " " + (+day) + ", " + y; };
+const year = g => +g.release_date.slice(0, 4);
+const esc = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+
+const byTitle = Object.fromEntries(GAMES.map(g => [g.title, g]));
+const followedBy = {};
+GAMES.forEach(g => { if (g.continues_from) followedBy[g.continues_from] = g; });
+// A continuation "plays ahead" when a game placed after it in its chapter came out earlier.
+const playsAhead = g => GAMES.some(x => x.generation === g.generation && x.order > g.order && x.release_date < g.release_date);
+
+const years = GAMES.map(year);
+document.getElementById("eyebrow").textContent =
+  GAMES.length + " games · " + GENS.length + " generations · " + Math.min(...years) + " – " + Math.max(...years);
+
+const main = document.getElementById("timeline");
+const jumps = document.getElementById("jumps");
+GENS.forEach(g => {
+  const ys = g.games.map(year);
+  const sec = document.createElement("section");
+  sec.className = "gen"; sec.id = g.id;
+  sec.style.setProperty("--c", "var(--g" + g.gen + ")");
+  sec.style.setProperty("--s", "var(--s" + g.gen + ")");
+  sec.innerHTML =
+    '<div class="gen-head"><div class="gen-tag">' + g.gen + '</div>' +
+    '<h2>' + esc(g.name) + '</h2>' +
+    '<div class="gen-sub">' + g.games.length + ' games · ' + Math.min(...ys) + '–' + Math.max(...ys) + '</div></div>' +
+    '<ol class="games">' + g.games.map(x => {
+      let link = "";
+      const pre = x.continues_from && byTitle[x.continues_from];
+      if (pre) link = '<div class="link">Continues from #' + pre.order + ' ' + esc(pre.title) +
+        (pre.generation !== x.generation ? ', last generation' : playsAhead(x) ? ', so it plays ahead of its release date' : '') + '</div>';
+      else if (followedBy[x.title]) link = '<div class="link">Story continues directly in #' + followedBy[x.title].order + '</div>';
+      return '<li class="game" data-series="' + esc(x.series) + '">' +
+        '<div class="num">' + x.order + '</div>' +
+        '<div class="body"><div class="title">' + esc(x.title) + '</div>' +
+        '<div class="meta"><span class="plat">' + esc(x.platform) + '</span><span>' + fmt(x.release_date) +
+        (x.release_region === "PAL" ? '<span class="pal" title="Europe/Australia date: no North American release">PAL</span>' : '') + '</span>' +
+        '<button type="button" class="series" aria-pressed="false" data-series="' + esc(x.series) + '">' + esc(x.series) + '</button></div>' +
+        link + '</div></li>';
+    }).join("") + '</ol>';
+  main.appendChild(sec);
+
+  const a = document.createElement("a");
+  a.href = "#" + g.id;
+  a.style.setProperty("--c", "var(--g" + g.gen + ")");
+  a.style.setProperty("--s", "var(--s" + g.gen + ")");
+  a.innerHTML = g.tag + ' <span class="n" data-gen="' + g.id + '">' + g.games.length + '</span>';
+  jumps.appendChild(a);
+});
+
+// Series highlight
+let active = null;
+const filterBar = document.getElementById("filter");
+function setSeries(s) {
+  active = (s === active) ? null : s;
+  document.body.classList.toggle("filtering", !!active);
+  filterBar.hidden = !active;
+  let total = 0;
+  GENS.forEach(g => {
+    const sec = document.getElementById(g.id);
+    let c = 0;
+    sec.querySelectorAll(".game").forEach(li => {
+      const m = !!active && li.dataset.series === active;
+      li.classList.toggle("match", m);
+      if (m) c++;
+    });
+    total += c;
+    sec.classList.toggle("empty", !!active && c === 0);
+    document.querySelector('.n[data-gen="' + g.id + '"]').textContent = active ? c : g.games.length;
+  });
+  document.querySelectorAll("button.series").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.series === active)));
+  if (active) {
+    document.getElementById("fName").textContent = active;
+    document.getElementById("fCount").textContent = total + (total === 1 ? " game" : " games");
+  }
+}
+document.addEventListener("click", e => { const b = e.target.closest("button.series"); if (b) setSeries(b.dataset.series); });
+document.getElementById("fClear").addEventListener("click", () => setSeries(active));
+</script>
+</body>
+</html>
